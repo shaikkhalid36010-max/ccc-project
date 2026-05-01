@@ -1,0 +1,103 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --card: #151c32;
+  --text: #e8ecff;
+  --muted: #aab4dc;
+  --accent: #6ea8fe;
+  --accent-2: #7bf1a8;
+  --border: #273457;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, #142042 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+.container {
+  width: min(980px, 92vw);
+  margin: 2rem auto 3rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+}
+
+.hero p {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+}
+
+.card {
+  background: linear-gradient(180deg, #1a2442 0%, var(--card) 100%);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+textarea {
+  width: 100%;
+  min-height: 240px;
+  resize: vertical;
+  border-radius: 10px;
+  padding: 0.8rem;
+  border: 1px solid var(--border);
+  background: #0f1730;
+  color: var(--text);
+  font-family: Consolas, "Courier New", monospace;
+  line-height: 1.4;
+}
+
+.actions {
+  margin-top: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#loadSampleBtn {
+  background: #293b69;
+  color: var(--text);
+}
+
+#optimizeBtn {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #0d1530;
+}
+
+.output {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0f1730;
+  padding: 0.8rem;
+  white-space: pre-wrap;
+  font-family: Consolas, "Courier New", monospace;
+  min-height: 120px;
+}

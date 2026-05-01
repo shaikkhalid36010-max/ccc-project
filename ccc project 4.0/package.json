@@ -1,0 +1,17 @@
+{
+  "name": "ccc-project-4.0",
+  "version": "1.0.0",
+  "description": "Food Delivery Batch Optimizer web app (Greedy + Bitmask DP)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
